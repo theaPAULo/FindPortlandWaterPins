@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-26T19:42:56Z",
+  "updated_at": "2026-11-28T18:18:46Z",
   "venues": {
     "active": 217,
     "display": "210+",
@@ -20,7 +20,7 @@
     },
     {
       "name": "Food Trucks",
-      "count": 23
+      "count": 24
     },
     {
       "name": "Shops",
@@ -36,7 +36,7 @@
     },
     {
       "name": "Offices & Workplaces",
-      "count": 15
+      "count": 14
     },
     {
       "name": "Grocery & Markets",
@@ -56,7 +56,7 @@
     }
   ],
   "cans": {
-    "total": 332253,
+    "total": 332325,
     "since": "2024-02"
   }
 }
