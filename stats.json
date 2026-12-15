@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-14T02:01:49Z",
+  "updated_at": "2026-12-15T07:47:29Z",
   "venues": {
-    "active": 216,
+    "active": 215,
     "display": "210+",
     "window_months": 18
   },
@@ -15,12 +15,12 @@
       "count": 27
     },
     {
-      "name": "Hotels",
+      "name": "Food Trucks",
       "count": 24
     },
     {
-      "name": "Food Trucks",
-      "count": 24
+      "name": "Hotels",
+      "count": 23
     },
     {
       "name": "Shops",
@@ -56,7 +56,7 @@
     }
   ],
   "cans": {
-    "total": 339505,
+    "total": 340465,
     "since": "2024-02"
   }
 }
