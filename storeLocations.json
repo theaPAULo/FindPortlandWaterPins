@@ -938,14 +938,14 @@
     "type": "Venue"
   },
   {
-    "name": "Farmer and the Beast",
+    "name": "Farmer and the Beast (NW)",
     "address": "1845 NW 23rd Pl, Portland, OR 97210",
     "latitude": 45.5362156,
     "longitude": -122.7000932,
     "type": "Restaurant"
   },
   {
-    "name": "Farmer and the Beast",
+    "name": "Farmer and the Beast (Beaverton)",
     "address": "12675 Southwest 1st Street, Beaverton, OR",
     "latitude": 45.4867061,
     "longitude": -122.8069168,
@@ -1575,6 +1575,13 @@
     "type": "Restaurant"
   },
   {
+    "name": "Bun Bandits",
+    "address": "4400 SW Garden Home Rd, Portland, OR 97219, Portland, OR 97219",
+    "latitude": 45.465862988649,
+    "longitude": -122.722206841156,
+    "type": "Food Truck"
+  },
+  {
     "name": "Rad Magic Subs",
     "address": "2824 SE Gladstone Street, Portland, OR, 97202",
     "latitude": 45.4931934,
@@ -1764,10 +1771,17 @@
     "type": "Office"
   },
   {
-    "name": "Farmer and the Beast",
+    "name": "Farmer and the Beast (Multnomah Village)",
     "address": "3675 SW Troy St, Portland OR 97219",
     "latitude": 45.46844979999999,
     "longitude": -122.7150266,
     "type": "Food Truck"
+  },
+  {
+    "name": "EVEN Hotel Portland",
+    "address": "11784 NW Cedar Falls, Portland, OR 97229",
+    "latitude": 45.520793630467,
+    "longitude": -122.799963211874,
+    "type": "Hotel"
   }
 ]
