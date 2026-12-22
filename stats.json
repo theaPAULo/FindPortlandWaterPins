@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-21T19:52:19Z",
+  "updated_at": "2026-12-22T17:36:55Z",
   "venues": {
-    "active": 216,
+    "active": 214,
     "display": "210+",
     "window_months": 18
   },
   "categories": [
     {
       "name": "Restaurants",
-      "count": 48
+      "count": 47
     },
     {
       "name": "Cafes",
@@ -40,7 +40,7 @@
     },
     {
       "name": "Grocery & Markets",
-      "count": 11
+      "count": 10
     },
     {
       "name": "Fitness & Wellness",

@@ -329,13 +329,6 @@
     "category": "Restaurants"
   },
   {
-    "name": "Two Zone Chicken",
-    "address": "111 N Failing St, Portland, OR 97227",
-    "latitude": 45.5509006,
-    "longitude": -122.6674303,
-    "category": "Restaurants"
-  },
-  {
     "name": "Artisserie Fine Bakery",
     "address": "710 NW 23rd Ave, Portland, OR 97210",
     "latitude": 45.527903,
@@ -1313,13 +1306,6 @@
     "address": "11155 NE Halsey St, Portland, OR 97220",
     "latitude": 45.5337473,
     "longitude": -122.5477927,
-    "category": "Grocery & Markets"
-  },
-  {
-    "name": "Gustine Market",
-    "address": "3150 Gustine Ave, St. Louis, MO 63116",
-    "latitude": 38.6020146,
-    "longitude": -90.2495411,
     "category": "Grocery & Markets"
   },
   {
