@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-23T17:27:48Z",
+  "updated_at": "2026-12-24T17:21:43Z",
   "venues": {
-    "active": 214,
+    "active": 213,
     "display": "210+",
     "window_months": 18
   },
@@ -12,7 +12,7 @@
     },
     {
       "name": "Cafes",
-      "count": 27
+      "count": 26
     },
     {
       "name": "Food Trucks",
@@ -20,7 +20,7 @@
     },
     {
       "name": "Hotels",
-      "count": 23
+      "count": 24
     },
     {
       "name": "Shops",
@@ -32,7 +32,7 @@
     },
     {
       "name": "Theaters & Venues",
-      "count": 16
+      "count": 15
     },
     {
       "name": "Offices & Workplaces",
@@ -56,7 +56,7 @@
     }
   ],
   "cans": {
-    "total": 342073,
+    "total": 343489,
     "since": "2024-02"
   }
 }
