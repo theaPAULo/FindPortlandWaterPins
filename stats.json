@@ -1,14 +1,14 @@
 {
-  "updated_at": "2027-01-01T18:20:51Z",
+  "updated_at": "2027-01-02T16:58:07Z",
   "venues": {
-    "active": 213,
+    "active": 215,
     "display": "210+",
     "window_months": 18
   },
   "categories": [
     {
       "name": "Restaurants",
-      "count": 47
+      "count": 49
     },
     {
       "name": "Cafes",
@@ -56,7 +56,7 @@
     }
   ],
   "cans": {
-    "total": 344209,
+    "total": 345025,
     "since": "2024-02"
   }
 }

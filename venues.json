@@ -231,6 +231,20 @@
     "category": "Restaurants"
   },
   {
+    "name": "Nicholas Restaurant (Gresham)",
+    "address": "323 N Main Ave, Gresham, OR 97030",
+    "latitude": 45.499859400959,
+    "longitude": -122.431036733613,
+    "category": "Restaurants"
+  },
+  {
+    "name": "Nicholas Restaurant (SE Madison)",
+    "address": "1109 SE Madison St, Portland, OR 97214",
+    "latitude": 45.512984855652,
+    "longitude": -122.65453562833,
+    "category": "Restaurants"
+  },
+  {
     "name": "Nonavo Pizza",
     "address": "110 W 6th St, Vancouver, WA 98660",
     "latitude": 45.6258055,
