@@ -1783,5 +1783,33 @@
     "latitude": 45.520793630467,
     "longitude": -122.799963211874,
     "type": "Hotel"
+  },
+  {
+    "name": "Aloft by Marriott Hillsboro-Beaverton",
+    "address": "1705 Northeast Amberglen Pkwy, Hillsboro, OR 97006",
+    "latitude": 45.532444787257,
+    "longitude": -122.883652010983,
+    "type": "Hotel"
+  },
+  {
+    "name": "Jade Dragonfly Acupuncture",
+    "address": "2025 se Jefferson St, Milwaukie, OR 97222",
+    "latitude": 45.443360820459,
+    "longitude": -122.640772882795,
+    "type": "Clinic"
+  },
+  {
+    "name": "Nicholas Restaurant (SE Madison)",
+    "address": "1109 SE Madison St, Portland, OR 97214",
+    "latitude": 45.512984855652,
+    "longitude": -122.65453562833,
+    "type": "Restaurant"
+  },
+  {
+    "name": "Nicholas Restaurant (Gresham)",
+    "address": "323 N Main Ave, Gresham, OR 97030",
+    "latitude": 45.499859400959,
+    "longitude": -122.431036733613,
+    "type": "Restaurant"
   }
 ]
